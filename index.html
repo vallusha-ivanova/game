@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Прыгун - Платформер на JavaScript</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-gamepad"></i> Прыгун</h1>
+            <p class="subtitle">Классический 2D платформер на чистом JavaScript</p>
+        </header>
+
+        <div class="game-wrapper">
+            <div class="game-info">
+                <div class="score-board">
+                    <div class="score-item">
+                        <i class="fas fa-coins"></i>
+                        <span>Монеты: <span id="coinCounter">0</span></span>
+                    </div>
+                    <div class="score-item">
+                        <i class="fas fa-heart"></i>
+                        <span>Жизни: <span id="livesCounter">3</span></span>
+                    </div>
+                    <div class="score-item">
+                        <i class="fas fa-flag-checkered"></i>
+                        <span>Уровень: <span id="levelCounter">1</span></span>
+                    </div>
+                    <div class="score-item">
+                        <i class="fas fa-stopwatch"></i>
+                        <span>Время: <span id="timeCounter">0</span>с</span>
+                    </div>
+                </div>
+                
+                <div class="controls">
+                    <button id="startBtn" class="btn btn-success">
+                        <i class="fas fa-play"></i> Старт
+                    </button>
+                    <button id="pauseBtn" class="btn btn-warning">
+                        <i class="fas fa-pause"></i> Пауза
+                    </button>
+                    <button id="restartBtn" class="btn btn-danger">
+                        <i class="fas fa-redo"></i> Рестарт
+                    </button>
+                </div>
+            </div>
+
+            <canvas id="gameCanvas" width="800" height="500"></canvas>
+
+            <div class="instructions">
+                <h3><i class="fas fa-info-circle"></i> Управление</h3>
+                <div class="keys">
+                    <div class="key-group">
+                        <div class="key"><i class="fas fa-arrow-left"></i> или A</div>
+                        <span>Движение влево</span>
+                    </div>
+                    <div class="key-group">
+                        <div class="key"><i class="fas fa-arrow-right"></i> или D</div>
+                        <span>Движение вправо</span>
+                    </div>
+                    <div class="key-group">
+                        <div class="key"><i class="fas fa-arrow-up"></i> или ПРОБЕЛ</div>
+                        <span>Прыжок</span>
+                    </div>
+                </div>
+                <p class="objective">
+                    <i class="fas fa-bullseye"></i> <strong>Цель:</strong> Соберите все монеты и избегайте врагов!
+                </p>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>
+                <i class="fas fa-robot"></i> Игра создана с использованием DeepSeek AI помощника
+            </p>
+        </div>
+    </div>
+
+    <!-- Скрипты -->
+    <script src="js/InputHandler.js"></script>
+    <script src="js/Player.js"></script>
+    <script src="js/Platform.js"></script>
+    <script src="js/Coin.js"></script>
+    <script src="js/Enemy.js"></script>
+    <script src="js/Collision.js"></script>
+    <script src="js/Levels.js"></script>
+    <script src="js/Game.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
